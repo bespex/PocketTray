@@ -86,6 +86,8 @@ ln -s "$PWD/PocketTray/PocketTray@spex/files/PocketTray@spex" \
 
 - Reload after code changes:
   `dbus-send --session --dest=org.Cinnamon --type=method_call /org/Cinnamon org.Cinnamon.ReloadXlet string:'PocketTray@spex' string:'APPLET'`
+- Release: set `version` in `metadata.json`, write `release-notes/<version>.md` (the text of the
+  GitHub release) and the entry in `CHANGELOG.md`, commit, then push the tag `v<version>`
 - Logs: Looking Glass (`Alt+F2`, `lg`) or `~/.xsession-errors`, lines start with `PocketTray:`
 - Screenshot: `tools/screenshot/shoot.sh` takes it in English, light and dark, in a second Cinnamon on an
   invisible display; the running desktop is not touched

@@ -40,12 +40,46 @@ jobs:
           name: packages
           path: dist/*
 
+      # The text of the release: release-notes/<version>.md (if there is one), then how to install;
+      # the list of commits follows (generate_release_notes)
+      - name: Release text
+        if: startsWith(github.ref, 'refs/tags/')
+        run: |
+          version=$(jq -r .version PocketTray@spex/files/PocketTray@spex/metadata.json)
+          if [ ! -f "release-notes/$version.md" ]; then
+            echo "::warning::No release notes: release-notes/$version.md does not exist"
+          fi
+          {
+            if [ -f "release-notes/$version.md" ]; then cat "release-notes/$version.md"; echo; fi
+            cat <<'TEXT'
+          ## Install (Cinnamon, e.g. Linux Mint 22+)
+
+          From the be spex APT repository (updates come with `apt upgrade`), set up once as described
+          on https://bespex.run/apt/, then:
+
+          ```bash
+          sudo apt install pockettray
+          ```
+
+          Or install the package from this release directly:
+
+          ```bash
+          sudo apt install ./pockettray_*_all.deb
+          ```
+
+          Then add **PocketTray** to the panel: *System Settings → Applets*. It replaces the stock
+          *System Tray* and *XApp Status Applet*. Verify the download with `sha256sum -c SHA256SUMS`.
+          TEXT
+          } > release-body.md
+          cat release-body.md
+
       - name: Publish release
         if: startsWith(github.ref, 'refs/tags/')
         uses: softprops/action-gh-release@v3
         with:
           files: dist/*
           generate_release_notes: true
+          body_path: release-body.md
 
       # The APT repository (bespex/apt) rebuilds on a schedule, but GitHub runs scheduled workflows
       # only every few hours: the release asks for a run at once. Needs the secret APT_DISPATCH_TOKEN
