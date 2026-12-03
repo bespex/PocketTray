@@ -19,20 +19,15 @@ PocketTray is an applet for the Cinnamon desktop (Linux Mint) only.
 
 ### With APT (Debian, Ubuntu, Linux Mint)
 
-Once, add the be spex repository:
-
-```sh
-curl -fsSLO https://bespex.github.io/packages/be-spex-archive-keyring.deb
-sudo apt install ./be-spex-archive-keyring.deb && sudo apt update
-```
-
-Then:
+From the [be spex APT repository](https://bespex.run/apt/) (set it up once, updates then come with
+`sudo apt upgrade`):
 
 ```sh
 sudo apt install pockettray
 ```
 
-Updates arrive with `sudo apt upgrade`. The package installs the applet system-wide.
+The package installs the applet system-wide. Then add **PocketTray** to the panel:
+*System Settings → Applets*.
 
 ### Other ways
 
