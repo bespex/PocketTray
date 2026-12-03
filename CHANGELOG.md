@@ -4,6 +4,13 @@ Versionen beschreiben das Applet, wie es im Spices-Verzeichnis erscheint.
 Die Beschreibung von 0.1.0 ist die README der Spices-PR; 0.2.0 ist der
 Nachtrag, der bei der nächsten Einreichung dazukommt.
 
+## 0.2.2 (noch nicht veröffentlicht)
+
+- Die Tasche bleibt offen, wenn ein Icon darin sein Menü öffnet, auch nach
+  der Wahl eines Eintrags. Sie schließt mit Escape, mit einem Klick daneben
+  und wenn ein Fenster den Fokus bekommt, etwa weil ein Klick auf ein Icon
+  das Fenster des Programms öffnet.
+
 ## 0.2.1 (noch nicht veröffentlicht)
 
 - Kurzbeschreibung vereinheitlicht: „System tray with a pocket for rarely used icons – by be-spex“.

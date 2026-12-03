@@ -211,7 +211,7 @@ class XEmbedHost {
     // this with a global modal grab; here the press is swallowed and sent to
     // the application on release instead, when the grab is gone (as in
     // collapsible-systray@feuerfuchs.eu). Inside the pocket, the pocket then
-    // closes so that its own modal grab doesn't block the menu either.
+    // releases its own modal grab so that it doesn't block the menu either.
     //
     // Clicks on the rest of the row (the name, the padding) are forwarded
     // the same way; clicks on the icon itself stop there, so nothing is sent
@@ -220,7 +220,7 @@ class XEmbedHost {
         const swallowPress = () => Clutter.EVENT_STOP;
         const forwardClick = (actor, event) => {
             icon.handle_event(Clutter.EventType.BUTTON_PRESS, event);
-            this._owner.pocket.closeIfContains(row);
+            this._owner.pocket.releaseIfContains(row);
             return Clutter.EVENT_STOP;
         };
         icon.connect("button-press-event", swallowPress);

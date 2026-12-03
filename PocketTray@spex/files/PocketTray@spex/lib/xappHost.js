@@ -219,7 +219,7 @@ class XAppHost {
 
     // A click is about to be forwarded to the application.
     onIconActivated(icon) {
-        this._owner.pocket.closeIfContains(icon.actor);
+        this._owner.pocket.releaseIfContains(icon.actor);
         const key = this._key(icon.proxy);
         if (this._surfaced.has(key)) {
             this._surface(key, SURFACE_END_AFTER_CLICK_MS);

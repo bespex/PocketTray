@@ -8,7 +8,7 @@
 //  - `id` identifies the icon in the hidden list: the proxy name, or the
 //    process name for unnamed StatusNotifierItems (resolved asynchronously)
 //  - before a click reaches the application, host.onIconActivated() lets
-//    the pocket close, so its modal grab can't block the application's menu
+//    the pocket release its grab, so it can't block the application's menu
 //  - a new picture or label is reported as activity, host.onIconActivity()
 //  - in the pocket's name rows, the name (and in the status layout the
 //    tooltip text) is shown next to the icon (setNameVisible())
@@ -396,7 +396,7 @@ class XAppStatusIcon {
         let [x, y, o] = this._pressInfo || this.getEventPositionInfo(actor);
         this._pressInfo = null;
 
-        // Close the pocket first: its modal grab would block the menu the
+        // Release the pocket's grab first: it would block the menu the
         // application is about to open.
         this._host.onIconActivated(this);
 
