@@ -24,8 +24,10 @@ PocketTray replaces both of Cinnamon's tray applets in one:
    - on – the icon stays in the panel
    - off – the icon goes into the pocket
 4. Click (or hover) the pocket button to open the pocket. Clicking an icon
-   in the pocket - or its name, if names are shown - closes the pocket, so
-   the application's menu can open.
+   in the pocket - or its name, if names are shown - works as in the panel.
+   The pocket stays open while the application's menu is open. It closes on
+   Escape, on a click beside it, and when a window gets the focus, for
+   example because the click opened the application's window.
 
 The pocket button only appears when the pocket holds at least one icon.
 

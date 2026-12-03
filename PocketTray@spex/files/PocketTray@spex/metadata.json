@@ -1,7 +1,7 @@
 {
     "uuid": "PocketTray@spex",
     "name": "PocketTray",
-    "description": "System tray with a pocket for rarely used icons – by be-spex",
+    "description": "System tray with a pocket for rarely used icons - by be-spex",
     "version": "0.2.2",
     "role": "tray",
     "max-instances": 1,

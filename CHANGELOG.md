@@ -10,6 +10,8 @@ Nachtrag, der bei der nächsten Einreichung dazukommt.
   der Wahl eines Eintrags. Sie schließt mit Escape, mit einem Klick daneben
   und wenn ein Fenster den Fokus bekommt, etwa weil ein Klick auf ein Icon
   das Fenster des Programms öffnet.
+- Kurzbeschreibung mit Bindestrich statt Gedankenstrich: Spices erlaubt in
+  `metadata.json` keine Unicode-Zeichen.
 
 ## 0.2.1 (noch nicht veröffentlicht)
 
