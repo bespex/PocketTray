@@ -1,10 +1,11 @@
 # Changelog
 
 Versionen beschreiben das Applet, wie es im Spices-Verzeichnis erscheint.
-Die Beschreibung von 0.1.0 ist die README der Spices-PR; 0.2.0 ist der
-Nachtrag, der bei der nächsten Einreichung dazukommt.
+Die Beschreibung von 0.1.0 ist die README der Spices-PR. Ab 0.2.0 erscheinen
+die Versionen als GitHub-Release und als Paket im APT-Repository; in Spices
+kommen sie mit der nächsten Einreichung dazu.
 
-## 0.2.2 (noch nicht veröffentlicht)
+## 0.2.2 (2026-12-03)
 
 - Die Tasche bleibt offen, wenn ein Icon darin sein Menü öffnet, auch nach
   der Wahl eines Eintrags. Sie schließt mit Escape, mit einem Klick daneben
@@ -13,11 +14,11 @@ Nachtrag, der bei der nächsten Einreichung dazukommt.
 - Kurzbeschreibung mit Bindestrich statt Gedankenstrich: Spices erlaubt in
   `metadata.json` keine Unicode-Zeichen.
 
-## 0.2.1 (noch nicht veröffentlicht)
+## 0.2.1 (2026-11-13)
 
 - Kurzbeschreibung vereinheitlicht: „System tray with a pocket for rarely used icons – by be-spex“.
 
-## 0.2.0 (noch nicht veröffentlicht)
+## 0.2.0 (2026-11-13)
 
 ### Neu
 - **Darstellung der Tasche** mit drei Stufen:
